@@ -59,7 +59,6 @@ I run Linux servers, NAS boxes and self-hosted services, and build the tools I w
 ```text
 2026-11-11 07:49  star     astryx                  starred
 2026-11-11 07:49  star     strapi                  starred
-2026-11-04 07:14  push     TermX                   1 commit to main
 ```
 
 ## 💾 Disk Sweeper
@@ -99,4 +98,4 @@ Scan in progress: 35 of 54 clean sectors found, 1 move by 1 player.
 
 <sub>Building systems, writing code, and keeping servers alive. &nbsp;·&nbsp; This README rebuilds itself every hour from the GitHub API (<a href="scripts/build-readme.mjs">scripts/build-readme.mjs</a>).</sub>
 
-<sub>Last changed 2026-12-06 08:03 WIB.</sub>
+<sub>Last changed 2026-12-07 00:58 WIB.</sub>

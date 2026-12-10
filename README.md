@@ -12,7 +12,7 @@ nmd@kroombox:~$ neofetch
  | :::::::::::  [##]   o o |   Languages TypeScript 33%, JavaScript 19%, Python 18%
  +-------------------------+   Commits   232 in the last 12 months, 415 contributions
  | :::::::::::  [##]   o o |   Streak    2 days now, best 7
- +-------------------------+   Last push printer-wireless on 2026-12-09
+ +-------------------------+   Last push scm-bestari on 2026-12-10
                                Newest    kasirku (2026-11-06)
 ```
 
@@ -32,10 +32,10 @@ I run Linux servers, NAS boxes and self-hosted services, and build the tools I w
 
 | Repository | Description | Language | Last push |
 |:--|:--|:-:|:-:|
+| **[scm-bestari](https://github.com/andiahmadnurmadani/scm-bestari)** | — | `TypeScript` | 2026‑12‑10 |
 | **[printer-wireless](https://github.com/andiahmadnurmadani/printer-wireless)** | — | `JavaScript` | 2026‑12‑09 |
 | **[kasirku](https://github.com/andiahmadnurmadani/kasirku)** | KasirKu POS - aplikasi kasir React + Vite dengan backend Express + MySQL | `TypeScript` | 2026‑11‑06 |
 | **[RAG-JEV](https://github.com/andiahmadnurmadani/RAG-JEV)** | — | `Python` | 2026‑10‑29 |
-| **[scm-bestari](https://github.com/andiahmadnurmadani/scm-bestari)** | — | `TypeScript` | 2026‑10‑23 |
 | **[TermX-Desktop](https://github.com/andiahmadnurmadani/TermX-Desktop)** | Connect. Automate. Operate. Free, open-source SSH client and ops workspace for macOS, Windows and Linux (Tauri + Rust). | `TypeScript` | 2026‑10‑22 |
 | **[sapawarga](https://github.com/andiahmadnurmadani/sapawarga)** | PKM Hallowarga - web app (React/Vite + Node.js) | `TypeScript` | 2026‑10‑16 |
 
@@ -99,4 +99,4 @@ Scan in progress: 35 of 54 clean sectors found, 1 move by 1 player.
 
 <sub>Building systems, writing code, and keeping servers alive. &nbsp;·&nbsp; This README rebuilds itself every hour from the GitHub API (<a href="scripts/build-readme.mjs">scripts/build-readme.mjs</a>).</sub>
 
-<sub>Last changed 2026-12-10 04:19 WIB.</sub>
+<sub>Last changed 2026-12-10 16:46 WIB.</sub>

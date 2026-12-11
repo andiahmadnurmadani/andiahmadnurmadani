@@ -10,7 +10,7 @@ nmd@kroombox:~$ neofetch
                                Uptime    4y 6m on GitHub
  +-------------------------+   Repos     33 public, 13 stars, 1 follower
  | :::::::::::  [##]   o o |   Languages TypeScript 33%, JavaScript 19%, Python 18%
- +-------------------------+   Commits   232 in the last 12 months, 417 contributions
+ +-------------------------+   Commits   232 in the last 12 months, 424 contributions
  | :::::::::::  [##]   o o |   Streak    4 days now, best 7
  +-------------------------+   Last push scm-bestari on 2026-12-10
                                Newest    kasirku (2026-11-06)
@@ -52,14 +52,12 @@ I run Linux servers, NAS boxes and self-hosted services, and build the tools I w
 
 | Contributions | Commits | Pull requests | Current streak | Longest streak | Busiest day | Favourite weekday |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **417** | 232 | 1 | 4 days | 7 days | 2026-10-27 (34) | Wednesday |
+| **424** | 232 | 1 | 4 days | 7 days | 2026-10-27 (34) | Wednesday |
 
 ## `$ tail -f activity.log`
 
 ```text
 2026-12-09 14:15  push     printer-wireless        1 commit to feat/settings-rbac-sqlite-hardeni
-2026-11-11 07:49  star     astryx                  starred
-2026-11-11 07:49  star     strapi                  starred
 ```
 
 ## 💾 Disk Sweeper
@@ -99,4 +97,4 @@ Scan in progress: 35 of 54 clean sectors found, 1 move by 1 player.
 
 <sub>Building systems, writing code, and keeping servers alive. &nbsp;·&nbsp; This README rebuilds itself every hour from the GitHub API (<a href="scripts/build-readme.mjs">scripts/build-readme.mjs</a>).</sub>
 
-<sub>Last changed 2026-12-11 10:36 WIB.</sub>
+<sub>Last changed 2026-12-12 04:01 WIB.</sub>

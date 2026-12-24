@@ -12,7 +12,7 @@ nmd@kroombox:~$ neofetch
  | :::::::::::  [##]   o o |   Languages TypeScript 33%, JavaScript 19%, Python 18%
  +-------------------------+   Commits   232 in the last 12 months, 450 contributions
  | :::::::::::  [##]   o o |   Streak    0 days now, best 7
- +-------------------------+   Last push printer-wireless on 2026-12-17
+ +-------------------------+   Last push kroombox-monitoring on 2026-12-24
                                Newest    kasirku (2026-11-06)
 ```
 
@@ -23,7 +23,7 @@ I run Linux servers, NAS boxes and self-hosted services, and build the tools I w
 | Project | What it does | Stack | Status |
 |:--|:--|:-:|:--|
 | **[TermX](https://github.com/andiahmadnurmadani/TermX)** | SSH client for Android with persistent tmux sessions, auto-reconnect, SFTP and a live server monitor. | `Kotlin` | 🟡 maintained<br><sub>★ 5 · 2026‑11‑04</sub> |
-| **[Kroombox Monitoring](https://github.com/andiahmadnurmadani/kroombox-monitoring)** | Self-hosted dashboard for websites, servers and NAS, with retries before alerts and one-click updates. | `TypeScript` | ⚪ idle<br><sub>★ 0 · 2026‑10‑13</sub> |
+| **[Kroombox Monitoring](https://github.com/andiahmadnurmadani/kroombox-monitoring)** | Self-hosted dashboard for websites, servers and NAS, with retries before alerts and one-click updates. | `TypeScript` | 🟢 active<br><sub>★ 0 · 2026‑12‑24</sub> |
 | **[KroomBase](https://kroombase.kroombox.com)** | Postgres per project, a REST endpoint for every table, file storage and an MCP server for AI tools. | `TypeScript` | 🟢 live<br><sub>kroombase.kroombox.com</sub> |
 
 ## `$ ls -t ~/repos | head`
@@ -104,4 +104,4 @@ Scan in progress: 35 of 54 clean sectors found, 1 move by 1 player.
 
 <sub>Building systems, writing code, and keeping servers alive. &nbsp;·&nbsp; This README rebuilds itself every hour from the GitHub API (<a href="scripts/build-readme.mjs">scripts/build-readme.mjs</a>).</sub>
 
-<sub>Last changed 2026-12-24 10:26 WIB.</sub>
+<sub>Last changed 2026-12-24 18:40 WIB.</sub>

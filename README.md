@@ -57,6 +57,7 @@ I run Linux servers, NAS boxes and self-hosted services, and build the tools I w
 ## `$ tail -f activity.log`
 
 ```text
+2026-12-24 07:44  release  slancar-updates         linux-v0.6.0-rc.2
 2026-12-23 16:00  release  slancar-updates         linux-channel
 2026-12-23 16:00  release  slancar-updates         linux-v0.6.1
 2026-12-16 12:34  release  web-server              v0.4.0
@@ -103,4 +104,4 @@ Scan in progress: 35 of 54 clean sectors found, 1 move by 1 player.
 
 <sub>Building systems, writing code, and keeping servers alive. &nbsp;·&nbsp; This README rebuilds itself every hour from the GitHub API (<a href="scripts/build-readme.mjs">scripts/build-readme.mjs</a>).</sub>
 
-<sub>Last changed 2026-12-23 17:23 WIB.</sub>
+<sub>Last changed 2026-12-24 10:26 WIB.</sub>

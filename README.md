@@ -9,7 +9,7 @@ nmd@kroombox:~$ neofetch
 /_/ |_/_/  /_/_____/           Location  Indonesia
                                Uptime    4y 6m on GitHub
  +-------------------------+   Repos     33 public, 13 stars, 1 follower
- | :::::::::::  [##]   o o |   Languages TypeScript 33%, JavaScript 19%, Python 18%
+ | :::::::::::  [##]   o o |   Languages TypeScript 33%, JavaScript 18%, Python 18%
  +-------------------------+   Commits   232 in the last 12 months, 450 contributions
  | :::::::::::  [##]   o o |   Streak    0 days now, best 7
  +-------------------------+   Last push kroombox-monitoring on 2026-12-24
@@ -41,7 +41,7 @@ I run Linux servers, NAS boxes and self-hosted services, and build the tools I w
 
 ## `$ du -sh --by-language`
 
-<img src="assets/languages.svg" alt="Languages by code size: TypeScript 33%, JavaScript 19%, Python 18%, Kotlin 9%, Go 5%, PHP 4%, CSS 4%, Other 9%" width="100%">
+<img src="assets/languages.svg" alt="Languages by code size: TypeScript 33%, JavaScript 18%, Python 18%, Kotlin 9%, Go 5%, PHP 4%, CSS 4%, Other 9%" width="100%">
 
 ## `$ git log --since=1.year`
 
@@ -57,6 +57,7 @@ I run Linux servers, NAS boxes and self-hosted services, and build the tools I w
 ## `$ tail -f activity.log`
 
 ```text
+2026-12-24 22:11  release  slancar-updates         linux-v0.6.1-2
 2026-12-24 07:44  release  slancar-updates         linux-v0.6.0-rc.2
 2026-12-23 16:00  release  slancar-updates         linux-channel
 2026-12-23 16:00  release  slancar-updates         linux-v0.6.1
@@ -64,7 +65,6 @@ I run Linux servers, NAS boxes and self-hosted services, and build the tools I w
 2026-12-16 10:48  release  web-server              v0.3.0
 2026-12-16 09:58  release  web-server              v0.2.0
 2026-12-16 09:34  release  web-server              v0.1.0
-2026-12-09 14:15  push     printer-wireless        1 commit to feat/settings-rbac-sqlite-hardeni
 ```
 
 ## 💾 Disk Sweeper
@@ -104,4 +104,4 @@ Scan in progress: 35 of 54 clean sectors found, 1 move by 1 player.
 
 <sub>Building systems, writing code, and keeping servers alive. &nbsp;·&nbsp; This README rebuilds itself every hour from the GitHub API (<a href="scripts/build-readme.mjs">scripts/build-readme.mjs</a>).</sub>
 
-<sub>Last changed 2026-12-24 18:40 WIB.</sub>
+<sub>Last changed 2026-12-25 01:55 WIB.</sub>
